@@ -90,8 +90,7 @@ Formada em **Têxtil em Moda** pela **USP** e atualmente estudante de **Análise
    └────────────────────────────────────┘
 ```
 
-- 💼 LinkedIn: [seu-link-aqui](https://www.linkedin.com/in/SEU-USUARIO)
-- 📧 E-mail: seu-email@exemplo.com
+- 💼 LinkedIn: [seu-link-aqui](https://www.linkedin.com/in/julia--carolina)
 
 <br>
 
