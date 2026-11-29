@@ -72,9 +72,9 @@ Formada em **Têxtil em Moda** pela **USP** e atualmente estudante de **Análise
 
 | 💾 | Projeto | Descrição |
 |:-:|---|---|
-| ☕ | **Coffee Tech** | Monitoramento de umidade do solo para cafeicultura (café arábica), com site, cadastro e dashboard |
-| 🛍️ | **InfoConnect** | TCC sobre monitoramento de fluxo e comportamento do consumidor no varejo, sem câmeras |
-| 🎬 | **Site de filmes** | Projeto integrador com cadastro, login, dashboard e resenhas |
+| ☕ | **Coffee Tech** | Projeto sobre monitoramento de umidade do solo para cafeicultura (café arábica), com site, cadastro e dashboard |
+| 🛍️ | **InfoConnect** | Projeto sobre monitoramento de fluxo e comportamento do consumidor no varejo, sem câmeras |
+| 🎬 | **Contraplano** | Projeto integrador com cadastro, login, dashboard e resenhas |
 | 🧩 | **Cruzadinha** | Jogo em HTML, CSS e JavaScript para Arquitetura Computacional |
 | 🐎 | **Turfe Amigo** | Corrida de cavalos com cadastro, voltas sorteadas e pódio |
 
