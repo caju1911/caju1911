@@ -107,6 +107,6 @@ Formada em **Têxtil em Moda** pela **USP** e atualmente estudante de **Análise
       ☆ ･ﾟ: *✧ obrigada por passar por aqui ✧*:･ﾟ ☆
 ```
 
-![visitas](https://komarev.com/ghpvc/?username=SEU-USUARIO&label=visitante%20n%C2%BA&color=ff69b4&style=for-the-badge)
+![visitas](https://komarev.com/ghpvc/?username=caju1911&label=visitante%20n%C2%BA&color=ff69b4&style=for-the-badge)
 
 </div>
